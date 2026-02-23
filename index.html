@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        .hidden {
+            background: orange;
+        }
+
+        .highlight {
+            color: blue;
+            font-size: 20px;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    
+    <div id="header">Header Text</div>
+    <p class="text">paragraph 1</p>
+    <p class="text">paragraph 2</p>
+
+
+    <div id="box">
+        this is my box
+    </div>
+
+    <script>
+
+        //  1: topic: id
+        // id element ke dhorar niyom
+        // 1.1: 
+        // const header = document.getElementById('header');
+        // console.log(header);
+        // 1.2: 
+        // const header = document.querySelector('#header');
+        // console.log(header);
+
+
+
+          //  2: topic : class 
+        // class element ke dhorar niyom 
+        // 2.1:
+        // const text = document.getElementsByClassName('text');
+        // console.log(text);
+        // 2.2:
+        // const text = document.querySelectorAll('.text');
+        // console.log(text);
+
+
+        //  3: topic : text changed
+
+        // id & class ar text changed :
+        // 3.1: id element text changed 
+        // id  element ar text changed korte hoy jevabe 
+        // const header = document.getElementById('header');
+        // console.log(header.innerText);
+
+        // header.innerText = 'I have a Changed it'
+        // console.log(header.innerText);
+
+
+        //   4: topic :  
+         // 4.1: class element ar text changed 
+        // class element ar text changed korte hoy javabe 
+
+        // const para = document.querySelectorAll('.text');
+        // console.log(para);
+
+        // for(let p of para) {
+        //     p.innerText = 'class element changed it'
+             
+        // }
+
+
+        // 4.1: class element ar style changed 
+        //  const para = document.querySelectorAll('.text');
+        // //  console.log(para[0].innerText = 'good by');
+        // console.log(para)
+        
+        //  for(let p of para) {
+        //     p.style.color = 'red';
+        //  }
+
+        // 4.2: class element ar text changed 
+        //  const para = document.querySelectorAll('.text');
+        // //  console.log(para[0].innerText = 'good by');
+        // console.log(para)
+        
+        //  for(let p of para) {
+        //      p.innerText = 'tata good bay dekha hobe morar por '
+        //  }
+
+
+        // let box = document.getElementById('box');
+        // box.innerHTML = '<h1> Hello vai </h1>'
+
+
+ 
+    </script>
+    
+
+    <script src="app.js"></script>
+    <script src="classListAdd.js"></script>
+</body>
+</html>
